@@ -1,0 +1,53 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+
+# Local runtime state and trading data
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+logs/
+*.log
+backups/
+
+# Build and test output
+bin/
+obj/
+dist/
+build/
+coverage/
+test-results/
+
+# Node / Expo / PWA dependencies and caches
+node_modules/
+.expo/
+.expo-shared/
+.npm/
+.pnpm-store/
+
+# Python tooling
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IDE and OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Temporary archives and extracted staging data (canonical source archives are tracked explicitly)
+/tmp/
+*.tmp
+*.partial
